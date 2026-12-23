@@ -1,9 +1,9 @@
 {
-  "version": "3.0.0",
-  "notes": "EchoLaunch 3: lighter and faster. New sound AI, voice commands with wake word (Hey Echo), close apps by voice, macros, optional Bangla voice.",
+  "version": "3.1.0",
+  "notes": "New Workshop: open or close a whole set of apps, websites, files and PC tools with one voice command or sound. Close just one app by name, or say 'eita close koro' for the window in front. Cleaner Activity list.",
   "installer": {
-    "url": "https://raw.githubusercontent.com/TawhidAhmedgfx/echolaunch-updates/main/v3/3.0.0/EchoLaunch-Setup-3.0.0.exe",
-    "size": 51630576,
-    "sha512": "fd9072a69a72eb6787ebb3240063ef3b6a984cdefc68567d269d849b9867fb5a3762cb15876462b3c4c65bd01e915e9182740a03b872f66335e8e4812b27cfae"
+    "url": "https://raw.githubusercontent.com/TawhidAhmedgfx/echolaunch-updates/main/v3/3.1.0/EchoLaunch-Setup-3.1.0.exe",
+    "size": 51654500,
+    "sha512": "3bc0b5d7345e45b78265659f2b0d8c91240ade736f628830d496138f348e4d6c127522a421c4a0c0dd6e60cf8a667aab1f1e9c7a635e98700fc8c8af2bce7cb1"
   }
 }
