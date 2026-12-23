@@ -1,9 +1,9 @@
 {
-  "version": "3.1.0",
-  "notes": "New Workshop: open or close a whole set of apps, websites, files and PC tools with one voice command or sound. Close just one app by name, or say 'eita close koro' for the window in front. Cleaner Activity list.",
+  "version": "3.1.1",
+  "notes": "Fixes the 'Access is denied' error when EchoLaunch was started twice. A stuck copy is now replaced by itself.",
   "installer": {
-    "url": "https://raw.githubusercontent.com/TawhidAhmedgfx/echolaunch-updates/main/v3/3.1.0/EchoLaunch-Setup-3.1.0.exe",
-    "size": 51654500,
-    "sha512": "3bc0b5d7345e45b78265659f2b0d8c91240ade736f628830d496138f348e4d6c127522a421c4a0c0dd6e60cf8a667aab1f1e9c7a635e98700fc8c8af2bce7cb1"
+    "url": "https://raw.githubusercontent.com/TawhidAhmedgfx/echolaunch-updates/main/v3/3.1.1/EchoLaunch-Setup-3.1.1.exe",
+    "size": 51650739,
+    "sha512": "a6abc11cc6647713e412d7718034112d61b4b289da2b86a5db8860b85d3bc665d8a8c8463594d6e604896869b8595676151570295392db0fd7b14db25b5d1203"
   }
 }
