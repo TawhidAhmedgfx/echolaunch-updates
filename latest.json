@@ -1,9 +1,9 @@
 {
-  "version": "3.1.1",
-  "notes": "Fixes the 'Access is denied' error when EchoLaunch was started twice. A stuck copy is now replaced by itself.",
+  "version": "3.2.0",
+  "notes": "Paste a whole list of websites at once. Choose which Chrome account opens. A workshop opens Chrome first, then all its websites in it. Say the wake word once and give several commands; you set how long it listens.",
   "installer": {
-    "url": "https://raw.githubusercontent.com/TawhidAhmedgfx/echolaunch-updates/main/v3/3.1.1/EchoLaunch-Setup-3.1.1.exe",
-    "size": 51650739,
-    "sha512": "a6abc11cc6647713e412d7718034112d61b4b289da2b86a5db8860b85d3bc665d8a8c8463594d6e604896869b8595676151570295392db0fd7b14db25b5d1203"
+    "url": "https://raw.githubusercontent.com/TawhidAhmedgfx/echolaunch-updates/main/v3/3.2.0/EchoLaunch-Setup-3.2.0.exe",
+    "size": 51665563,
+    "sha512": "847c91ca90ff3618dacead1c3b517e36a57c829fdf2cef4a435c1f01fae726c444c89b799075d48ec9b2b62e10c509ad7a9c4896b9e68e81f0a707b4b711b0d2"
   }
 }
