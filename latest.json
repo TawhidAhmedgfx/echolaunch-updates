@@ -1,0 +1,9 @@
+{
+  "version": "3.0.0",
+  "notes": "EchoLaunch 3: lighter and faster. New sound AI, voice commands with wake word (Hey Echo), close apps by voice, macros, optional Bangla voice.",
+  "installer": {
+    "url": "https://raw.githubusercontent.com/TawhidAhmedgfx/echolaunch-updates/main/v3/3.0.0/EchoLaunch-Setup-3.0.0.exe",
+    "size": 51630576,
+    "sha512": "fd9072a69a72eb6787ebb3240063ef3b6a984cdefc68567d269d849b9867fb5a3762cb15876462b3c4c65bd01e915e9182740a03b872f66335e8e4812b27cfae"
+  }
+}
